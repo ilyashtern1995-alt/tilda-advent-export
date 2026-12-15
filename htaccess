@@ -1,0 +1,28 @@
+ErrorDocument 403 /404.html
+ErrorDocument 404 /404.html
+
+DirectoryIndex page20353964.html
+
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} /robots.txt
+RewriteCond "%{DOCUMENT_ROOT}/robots_%{HTTP_HOST}.txt" -f
+RewriteRule ^(.*)$ robots_%{HTTP_HOST}.txt [NC,L]
+RewriteRule ^greatcity_beeline$ page33978834.html [NC]
+RewriteRule ^greatcity_beeline/$ page33978834.html [NC]
+
+RewriteRule ^mybusiness$ page35112848.html [NC]
+RewriteRule ^mybusiness/$ page35112848.html [NC]
+
+RewriteRule ^nationalprojects$ page28934437.html [NC]
+RewriteRule ^nationalprojects/$ page28934437.html [NC]
+
+RewriteRule ^entry_points$ page28962870.html [NC]
+RewriteRule ^entry_points/$ page28962870.html [NC]
+
+RewriteRule ^lukoil59$ page34735972.html [NC]
+RewriteRule ^lukoil59/$ page34735972.html [NC]
+
+RewriteRule ^members/ ma_start.html [NC,L]
+
+
